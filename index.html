@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <style>
+    #modal {
+        display:none;
+    }
+
+    .modal-overlay {
+        display:none;
+    }
+
+    #modal:checked ~ .modal-overlay{
+        display: block
+    }
+
+    #modal:checked + .open-modal {
+        display:none;
+    }
+
+    </style>
+
+
+
+    <input type="checkbox" id="modal">
+
+
+
+    <label class="open-modal" for="modal" > <img style="width: 200px; height: 200px;"  src="https://cdn.guardian.ng/wp-content/uploads/2017/10/grated-ginger.jpg" alt=""></label>
+
+    <div class="modal-overlay">
+        <div class="modal">
+            <h2>Modal Content</h2>
+            <p>This is the modal content.</p>
+            <label for="modal">Close Modal</label>
+        </div>
+
+        <div>
+    
+        
+    </div>
+</body>
+</html>
